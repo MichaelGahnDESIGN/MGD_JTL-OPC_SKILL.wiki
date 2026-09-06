@@ -6,11 +6,11 @@ Laut `README.md` (Abschnitt „Schnellstart"):
 
 ```bash
 # 1. Clone oder Skill-Verzeichnis
-git clone https://github.com/MichaelGahnDESIGN/MGD-JTL-OPC-Skill \
+git clone https://github.com/MichaelGahnDESIGN/MGD_JTL-OPC_SKILL \
   ~/.claude/skills/MGD-JTL-OPC-Skill
 
 # ChatGPT Codex:
-git clone https://github.com/MichaelGahnDESIGN/MGD-JTL-OPC-Skill \
+git clone https://github.com/MichaelGahnDESIGN/MGD_JTL-OPC_SKILL \
   ~/.codex/skills/MGD-JTL-OPC-Skill
 ```
 
